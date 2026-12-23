@@ -1,0 +1,38 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/storm/storm_state.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/sky/sky_system.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/player/storm_camera.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/world/landscape.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/world/roadside.gd" id="6"]
+[ext_resource type="Script" path="res://scripts/world/precipitation.gd" id="7"]
+[ext_resource type="Script" path="res://scripts/world/tornado.gd" id="8"]
+[ext_resource type="Script" path="res://scripts/storm/lightning.gd" id="9"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1")
+
+[node name="StormState" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="SkySystem" type="Node3D" parent="."]
+script = ExtResource("3")
+
+[node name="Chaser" type="Node3D" parent="."]
+script = ExtResource("4")
+
+[node name="Landscape" type="Node3D" parent="."]
+script = ExtResource("5")
+
+[node name="Roadside" type="Node3D" parent="."]
+script = ExtResource("6")
+
+[node name="Tornado" type="MeshInstance3D" parent="."]
+script = ExtResource("8")
+
+[node name="Lightning" type="Node3D" parent="."]
+script = ExtResource("9")
+
+[node name="Precipitation" type="Node3D" parent="."]
+script = ExtResource("7")
