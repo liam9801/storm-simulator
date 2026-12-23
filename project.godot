@@ -1,0 +1,94 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Storm Simulator"
+config/description="A real-time severe-weather simulator: volumetric supercells, tornadoes, lightning, rain and physically modelled thunder. Everything is generated procedurally at runtime."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.03, 0.04, 0.05, 1)
+boot_splash/show_image=false
+
+[audio]
+
+buses/default_bus_layout=""
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/use_debanding=true
+anti_aliasing/quality/screen_space_aa=1
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+environment/volumetric_fog/volume_size=96
+environment/volumetric_fog/volume_depth=96
+reflections/sky_reflections/fast_filter_high_quality=true
+textures/default_filters/anisotropic_filtering_level=4
+
+[shader_globals]
+
+storm_time={
+"type": "float",
+"value": 0.0
+}
+storm_wind={
+"type": "vec4",
+"value": Vector4(1, 0, 6, 0.3)
+}
+storm_wind_travel={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+storm_wet={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+storm_rain_travel={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+storm_rain_velocity={
+"type": "vec4",
+"value": Vector4(0, -9, 0, 0)
+}
+storm_ambient={
+"type": "vec4",
+"value": Vector4(0.3, 0.35, 0.4, 1)
+}
+storm_sun={
+"type": "vec4",
+"value": Vector4(1, 0.9, 0.7, 1)
+}
+storm_sun_dir={
+"type": "vec4",
+"value": Vector4(0, 0.3, 1, 0)
+}
+storm_flash={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+storm_haze={
+"type": "vec4",
+"value": Vector4(0.5, 0.55, 0.6, 0.0001)
+}
+storm_viewer={
+"type": "vec4",
+"value": Vector4(0, 2, 0, 0)
+}

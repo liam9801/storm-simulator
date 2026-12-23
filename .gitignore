@@ -1,0 +1,16 @@
+# Godot
+.godot/
+.import/
+*.translation
+export.cfg
+export_credentials.cfg
+
+# Builds
+/build/
+*.pck
+*.zip
+
+# Local captures
+/captures/
+
+.DS_Store
